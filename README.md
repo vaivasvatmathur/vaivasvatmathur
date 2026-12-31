@@ -46,5 +46,3 @@ Built with React, Node.js, Express, Prisma and PostgreSQL. [Try the live demo](h
 <br />
 
 <a href="https://my-1min-intro-website.vercel.app"><img src="./assets/minute.svg" width="100%" alt="Got one minute? Meet me properly on my intro site." /></a>
-
-(https://github.com/vaivasvatmathur/my_1min-intro_website).
